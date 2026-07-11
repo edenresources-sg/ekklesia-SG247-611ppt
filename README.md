@@ -1,0 +1,1 @@
+# ekklesia-SG247-611ppt
